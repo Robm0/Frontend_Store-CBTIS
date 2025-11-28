@@ -1,0 +1,562 @@
+:root {
+  --primario: #36383d;
+  --primarioOscuro: #191a1d;
+  --secundario: #788199;
+  --secundarioOscuro: #484f61;
+}
+
+code {
+  background-color: #f4f4f4;
+  padding: 4px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.tabla-comparacion {
+  width: 100%;
+  margin-top: 3rem;
+  border-collapse: collapse;
+  background: #222;
+  color: white;
+}
+.tabla-comparacion th, .tabla-comparacion td {
+  padding: 1rem;
+  border: 1px solid #444;
+}
+
+.caracteristicas {
+  background: #222;
+  padding: 1.5rem;
+  border-radius: 8px;
+  color: white;
+}
+
+.caracteristicas dt {
+  font-weight: bold;
+  color: var(--secundario);
+}
+
+
+html {
+  font-size: 62.5%;
+  font-family: sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  margin: 0;
+}
+
+
+/*Globales*/
+
+body {
+  margin: 0;
+  background-color: var(--primario);
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+p {
+  font-size: 1.8rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+  font-family: "staatliches";
+  color: var(--secundario);
+  margin: 0;
+}
+
+h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 3.2rem;
+}
+
+h3 {
+  font-size: 2.4rem;
+}
+
+/*carousel*/
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  margin: 2rem 0;
+}
+
+.slides {
+  display: flex;
+  animation: slide 15s infinite linear;
+}
+
+.slides img {
+  width: 100%;
+}
+
+@keyframes slide {
+  0% {transform: translateX(0);}
+  25% {transform: translateX(90%);}
+  50% {transform: translateX(0);}
+  75% {transform: translateX(-100%);}
+  100% {transform: translateX(0);}
+}
+
+/*typing*/
+
+.typing {
+  width: 40rem;
+  font-size: 4rem;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 4px solid white;
+  animation: typing 3s steps(22), blink .6s infinite;
+  margin: 0 3rem;
+}
+
+@keyframes typing {
+  from { width: 0; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.svg_code{
+  margin: 0 0 0 3rem;
+}
+
+/*welcome text*/
+
+.welcome{
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  
+}
+
+
+/*quote*/
+
+.testimonio {
+  margin: 4rem auto;
+  max-width: 70%;
+  padding: 2rem;
+  border-left: 6px solid var(--secundario);
+  background: #222;
+  color: white;
+}
+
+#anuncio{
+  width: 80vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.anuncio_contenido{
+  font-size: 6rem;
+}
+
+
+/* Animación al pasar el mouse sobre cada producto */
+.catalogo__item {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.catalogo__item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.4);
+}
+
+.catalogo__item img:hover {
+  filter: brightness(1.2) saturate(1.2);
+}
+
+
+/*   Cabecera   */
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header img {
+  width: 100%;
+  margin: 3rem 0;
+}
+
+/*   navegador   */
+
+
+nav{
+  background-color: var(--primarioOscuro);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+nav:hover {
+  filter: brightness(1.1);
+}
+
+
+a {
+  font-size: 3rem;
+  font-family: "Staatliches";
+  color: white;
+  transition: color 0.25s ease-in-out;
+}
+
+.nav__enlace:hover,
+.nav__enlace--activo:focus {
+  color: var(--secundario);
+}
+
+.nav__enlace{
+  font-family: "Staatliches";
+}
+
+/*   grid-container   */
+
+.catalogo {
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.catalogo__title {
+  margin: 2.5rem;
+}
+
+.catalogo__productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.tiendas-cerca, .promociones {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+.tiendas-cerca h2, .promociones h2 {
+    font-family: "Bebas Neue", cursive;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.promociones__iframe iframe {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+iframe{
+  width: 100%;
+  height: 350px; 
+  border: none;
+}
+
+.catalogo__item {
+  background-color: var(--primarioOscuro);
+  padding: 1rem;
+}
+
+.catalogo__item:hover iframe{
+  display: block;
+}
+
+.catalogo__item a {
+  margin: 0;
+}
+
+.catalogo__item img {
+  width: 100%;
+  height: auto;
+}
+
+.catalogo__info {
+  display: block;
+}
+
+.catalogo__shirt {
+  margin: 1rem 0;
+  font-size: 4rem;
+  text-align: center;
+  line-height: 1.2;
+  font-family: "Bebas Neue";
+  color: white;
+}
+
+.catalogo__precio {
+  font-size: 2.8rem;
+  margin: 1rem 0;
+  text-align: center;
+  line-height: 1.2;
+  font-family: "Bebas Neue";
+  color: var(--secundarioOscuro);
+}
+
+.grafico {
+  min-height: 30rem;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.grafico__a {
+  background-image: url(FrontEndStore_inicio/img/grafico1.jpg);
+  grid-column: 1 / 3;
+  grid-row: 2 / 3;
+}
+
+.grafico__b {
+  background-image: url(FrontEndStore_inicio/img/grafico2.jpg);
+  grid-column: 2 / 4;
+  grid-row: 5 / 6;
+}
+
+/*   pie de página   */
+
+footer {
+  height: 10vh;
+  width: 100%;
+  background-color: var(--primarioOscuro);
+  margin: 5rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*   Media queries   */
+
+@media (max-width: 768px) {
+  .catalogo__productos {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100vw;
+  }
+
+  .grafico {
+    grid-column: 1 / 3;
+  }
+
+  .grafico__a {
+    grid-row: 2 / 3;
+  }
+
+  .grafico__b {
+    grid-row: 8 / 9;
+  }
+}
+
+@media (max-width: 452px) {
+  .catalogo__productos {
+    grid-template-columns: 100%;
+  }
+
+  .grafico {
+    grid-column: 1/ 2;
+  }
+}
+
+/*   Nosotros   */
+
+h1 {
+  margin: 0.67em;
+}
+
+.contenedor {
+  max-width: 140rem;
+  margin: 2rem auto;
+}
+
+p {
+  font-weight: lighter;
+}
+
+/*  grid-1  */
+
+.nosotros {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: center;
+  place-items: center;
+}
+
+/*   comprar   */
+
+.comprar {
+  margin: 1rem;
+}
+
+.bloque img {
+  width: 100%;
+}
+
+/*  grid-2  */
+
+.bloques-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+/*   media query   */
+
+@media (max-width: 768px) {
+  .nosotros {
+    grid-template-columns: 100%;
+    grid-row: 1/2;
+  }
+
+  .bloques-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 452px) {
+  .bloques-grid {
+    grid-template-columns: 100%;
+  }
+}
+
+/*   Shop-product   */
+
+.shop {
+  width: 100%;
+}
+
+.shirt {
+  display: grid;
+  border: thick solid black;
+  place-items: center;
+  width: 95%;
+  margin: 0 auto;
+  grid-template-columns: 45% 1fr;
+  grid-template-rows: 100%;
+  gap: 2rem;
+  padding: 3rem 2rem;
+}
+
+.shirt img {
+  width: 90%;
+}
+
+.if {
+  margin: 2rem 0;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 5rem 1rem;
+}
+
+select {
+  cursor: pointer;
+  grid-area: select;
+  grid-column: 1/2;
+  grid-row: 1/2;
+  font-size: 2rem;
+  border: 1rem solid #5a6279;
+  padding: 1rem;
+  background-color: #b5bac9;
+}
+
+.form input[type="number"] {
+  grid-area: number;
+  grid-column: 2/3;
+  grid-row: 1/2;
+  font-size: 1.75rem;
+  border: 1rem solid #5a6279;
+  padding: 1rem;
+  background-color: #b5bac9;
+}
+
+.form input[type="button"] {
+  cursor: pointer;
+  grid-area: submit;
+  grid-column: 1/3;
+  grid-row: 2/3;
+  font-size: 2rem;
+  background-color: var(--secundario);
+  border: none;
+  padding: 2rem;
+  margin: 1rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.form input[type="button"]:hover {
+  background-color: rgb(122, 133, 165);
+}
+
+/*   media query   */
+
+@media (max-width: 830px) {
+  .shirt {
+    grid-template-columns: 100%;
+    grid-template-rows: none;
+  }
+
+  .shirt img {
+    width: 100%;
+  }
+
+  .form {
+    grid-template-columns: 100%;
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  .form input[type="number"] {
+    grid-column: 1/2;
+    grid-row: 2/3;
+  }
+
+  .form input[type="button"] {
+    grid-column: 1/2;
+    grid-row: 3/4;
+  }
+}
+
+form{
+  display: grid;
+  grid-template-columns: repeat(2,fr);
+  place-content: center;
+  width:100%;
+}
+
+.shop{
+  display: flex;
+  width: 80vw;
+  align-items: center;
+  justify-content: center;
+}

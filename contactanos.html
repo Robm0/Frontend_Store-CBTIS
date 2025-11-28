@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos - Front-end Store</title>
+  <link rel="stylesheet" href="normalize.css">
+  <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">
+      <img src="FrontEndStore_inicio/img/logo.png" alt="logo" class="logo">
+    </a>
+  </header>
+  <nav class="nav">
+    <a href="index.html" class="nav__enlace">Tienda</a>
+    <a href="nosotros.html" class="nav__enlace">Nosotros</a>
+    <a href="contactanos.html" class="nav__enlace">Contáctanos</a>
+  </nav>
+
+  <main class="contacto">
+    <h1>Contáctanos</h1>
+    <form action="contact.php" method="POST" class="form-contacto">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="telefono">Número telefónico:</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Front-end store - todos los derechos reservados 2025</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Front-end Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <div class="welcome">
+    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" class="svg_code">
+    <path d="M16 18l6-6-6-6"></path>
+
+    <path d="M8 6l-6 6 6 6"></path>
+    </svg>
+    <h2 class="typing">¡Bienvenido programador!</h2>
+  </div>
+
+  <body>
+    <header>
+      <a href="index.html">
+        <img src="FrontEndStore_inicio/img/logo.png" alt="logo" class="logo" />
+      </a>
+    </header>
+    <nav class="nav">
+      <a href="index.html" class="nav__enlace">Tienda</a>
+      <a href="nosotros.html" class="nav__enlace">Nosotros</a>
+      <a href="contactanos.html" class="nav__enlace">Contáctanos</a>
+      <a href="carrito.html" class="nav__enlace cart-link">
+      🛒 <span id="cart-count">0</span>
+      </a>
+    </nav>
+
+      <!-- Anuncio -->
+    <div id="anuncio">
+      <p class="anuncio_contenido">Descuento del <mark>20%</mark> en tu primera compra.</p>
+    </div>
+    
+    <!-- Tiendas cerca de ti -->
+    <section class="tiendas-cerca">
+      <h2>Tiendas con ofertas a 5km de ti</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.8570212376726!2d-101.70795018492618!3d21.122043785874594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842c7c0d3bffb9fb%3A0x69d8c8c3a5ed08f3!2sLe%C3%B3n%2C%20Guanajuato!5e0!3m2!1ses-419!2smx!4v1698150000000!5m2!1ses-419!2smx"
+        width="100%"
+        height="350"
+        style="border:0; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.1);"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </section>
+    <!-- Promociones -->
+  <section class="promociones">
+    <h2>Promociones y novedades</h2>
+    <div class="promociones__iframe">
+      <iframe 
+        width="100%" 
+        height="400" 
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+        title="Video de Promociones" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+    <!-- Carrusel -->
+  <section class="carousel">
+  <div class="slides">
+    <img src="FrontEndStore_inicio/img/1.jpg">
+    <img src="FrontEndStore_inicio/img/2.jpg">
+    <img src="FrontEndStore_inicio/img/3.jpg">
+    <img src="FrontEndStore_inicio/img/4.jpg">
+  </div>
+</section>
+
+
+    <main class="catalogo">
+      <h1 class="catalogo__title">Nuestros Productos</h1>
+      <article class="catalogo__productos">
+
+          <!-- Tabla de comparación -->
+        <table class="tabla-comparacion">
+  <tr>
+    <th>Producto</th>
+    <th>Precio</th>
+    <th>Popularidad</th>
+  </tr>
+  <tr>
+    <td>Camisa React</td>
+    <td>$25</td>
+    <td>★★★★★</td>
+  </tr>
+  <tr>
+    <td>Camisa Angular</td>
+    <td>$25</td>
+    <td>★★★★☆</td>
+  </tr>
+</table>
+
+
+        <!--Producto 1-->
+        <div class="catalogo__item">
+              <a href="producto-vue.html"
+                ><img src="FrontEndStore_inicio/img/1.jpg" alt="camisa-vuejs" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">VUEJS</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>VUEJS</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="1"
+                  data-name="Camisa VUEJS"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/1.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 2-->
+            <div class="catalogo__item">
+              <a href="producto-angular.html"
+                ><img
+                  src="FrontEndStore_inicio/img/2.jpg" alt="camisa-angularjs"
+                  alt="camisa-angularjs"
+                />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">ANGULARJS</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>ANGULARJS</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="2"
+                  data-name="Camisa ANGULAR"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/2.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 3-->
+            <div class="catalogo__item">
+              <a href="producto-react.html"
+                ><img src="FrontEndStore_inicio/img/3.jpg" alt="camisa-reactjs" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">REACT</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>REACT</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="3"
+                  data-name="Camisa REACT"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/3.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 4-->
+            <div class="catalogo__item">
+              <a href="producto-redux.html"
+                ><img src="FrontEndStore_inicio/img/4.jpg" alt="camisa-redux" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">REDUX</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>REDUX</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="4"
+                  data-name="Camisa REDUX"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/4.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 5-->
+            <div class="catalogo__item">
+              <a href="producto-node.html"
+                ><img src="FrontEndStore_inicio/img/5.jpg" alt="camisa-nodejs" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">NODEJS</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>NODEJS</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="5"
+                  data-name="Camisa NODEJS"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/5.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 6-->
+            <div class="catalogo__item">
+              <a href="producto-sass.html"
+                ><img src="FrontEndStore_inicio/img/6.jpg" alt="camisa-sass" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">SASS</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>SASS</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="6"
+                  data-name="Camisa SASS"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/6.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 7-->
+            <div class="catalogo__item">
+              <a href="producto-html.html"
+                ><img src="FrontEndStore_inicio/img/7.jpg" alt="html" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">HTML</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>HTML</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="7"
+                  data-name="Camisa HTML"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/7.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 8-->
+            <div class="catalogo__item">
+              <a href="producto-git.html"
+                ><img src="FrontEndStore_inicio/img/8.jpg" alt="camisa-github" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">GITHUB</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>GITHUB</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="8"
+                  data-name="Camisa GITHUB"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/8.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 9-->
+            <div class="catalogo__item">
+              <a href="producto-bulma.html"
+                ><img src="FrontEndStore_inicio/img/9.jpg" alt="camisa-bulma" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">BULMA</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>BULMA</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="9"
+                  data-name="Camisa BULMA"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/9.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 10-->
+            <div class="catalogo__item">
+              <a href="producto-type.html"
+                ><img src="FrontEndStore_inicio/img/10.jpg" alt="camisa-typescript"/>
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">TYPESCRIPT</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>TYPESCRIPT</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="10"
+                  data-name="Camisa TYPESCRIPT"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/10.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 11-->
+            <div class="catalogo__item">
+              <a href="producto-drupal.html"
+                ><img src="FrontEndStore_inicio/img/11.jpg" alt="camisa-reactjs" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">DRUPAL</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>DRUPAL</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="11"
+                  data-name="Camisa DRUPAL"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/11.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 12-->
+            <div class="catalogo__item">
+              <a href="producto-js.html"
+                ><img src="FrontEndStore_inicio/img/12.jpg" alt="camisa-javascript" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">JAVASCRIPT</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>JAVASCRIPT</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="12"
+                  data-name="Camisa JAVASCRIPT"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/12.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 13-->
+            <div class="catalogo__item">
+              <a href="producto-gra.html"
+                ><img src="FrontEndStore_inicio/img/13.jpg" alt="camisa-graphql" />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">GRAPHQL</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>GRAPHQL</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="13"
+                  data-name="Camisa GRAPHQL"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/13.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <!--Producto 14-->
+            <div class="catalogo__item">
+              <a href="producto-wp.html"
+                ><img
+                  src="FrontEndStore_inicio/img/14.jpg"
+                  alt="camisa-reactjs"
+                />
+                <div class="catalogo__info">
+                  <p class="catalogo__shirt">WORDPRESS</p>
+                  <p class="catalogo__precio">$25</p>
+                  <dl class="caracteristicas">
+                  <dt>Lenguaje:</dt>
+                  <dd>WORDPRESS</dd>
+                  <dt>Tipo:</dt>
+                  <dd>Camisa edición limitada</dd>
+                  <dt>Envío:</dt>
+                  <dd>Gratis a todo México</dd>
+                  </dl>
+                </div>
+              </a>
+              <!-- Botón del carrito -->
+              <button class="add-to-cart"
+                  data-id="14"
+                  data-name="Camisa WORDPRESS"
+                  data-price="25"
+                  data-img="FrontEndStore_inicio/img/14.jpg">
+                Agregar al carrito
+              </button>
+            </div>
+
+            <div class="grafico grafico__a"></div>
+          <div class="grafico grafico__b"></div>
+      </article>
+    </main>
+
+    <blockquote class="testimonio">
+      “Las mejores camisas para programadores — ¡cómodas y con estilo!”
+      <cite>– Cliente satisfecho</cite>
+    </blockquote>
+
+    <canvas id="ventasCanvas" width="400" height="200"></canvas>
+
+
+    <footer>
+      <p>Front-end store - todos los derechos reservados 2025</p>
+      <p>Todas nuestras camisas están hechas con tecnología<abbr title="High Quality Cotton">HQC</abbr>.</p>
+    </footer>
+  </body>
+
+  <script src="FrontEndStore_inicio/js/cart.js"></script>
+
+</html>

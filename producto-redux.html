@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Staatliches&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html">
+        <img src="FrontEndStore_inicio/img/logo.png" alt="logo" class="logo" />
+      </a>
+    </header>
+    <nav class="nav">
+      <a href="index.html" class="nav__enlace--activo">Tienda</a>
+      <a href="nosotros.html" class="nav__enlace--activo">Nosotros</a>
+      <a href="contactanos.html" class="nav__enlace nav__enlace--activo">Contáctanos</a>
+      <a href="carrito.html" class="nav__enlace cart-link">
+      🛒 <span id="cart-count">0</span></a>
+    </nav>
+    <main class="shop">
+      <h1>REDUX</h1>
+      <section class="shirt">
+        <img src="FrontEndStore_inicio/img/4.jpg" alt="VUE" />
+        <div class="shirt__contenido">
+          <p class="if">
+            Redux es una biblioteca para el manejo del estado de aplicaciones JavaScript, especialmente útil en aplicaciones React. Centraliza el estado y lo hace predecible.
+          </p>
+          <code>{ type: 'SALUDO', payload: 'Hola Mundo' }</code>
+          <div>
+            <form action="qwerty@uiop" class="form">
+              <select>
+                  <optgroup label="Tallas estándar">
+                  <option>S</option>
+                  <option>M</option>
+                  <option>L</option>
+                </optgroup>
+                  <optgroup label="Tallas extra">
+                  <option>XL</option>
+                  <option>XXL</option>
+                </optgroup>
+              </select>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>front-end store - todos los derechos reservados 2025</p>
+    </footer>
+  </body>
+</html>
